@@ -25,10 +25,6 @@ models/
 *.sqlite
 *.sqlite3
 
-# Local generated calibration
-config/calibration_config.json
-config/*.local.json
-
 # OS/editor noise
 .DS_Store
 Thumbs.db
