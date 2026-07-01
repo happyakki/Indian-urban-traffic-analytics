@@ -1,0 +1,36 @@
+# Python environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python caches and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local media inputs and generated outputs
+video/
+output_video/
+
+# Large local model files
+indian_traffic_analytics/models/
+models/
+*.pt
+*.onnx
+*.engine
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Local generated calibration
+config/calibration_config.json
+config/*.local.json
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

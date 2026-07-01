@@ -1,0 +1,9 @@
+opencv-python
+numpy
+torch
+ultralytics
+filterpy
+sqlalchemy
+psycopg2-binary
+flask
+pytest
